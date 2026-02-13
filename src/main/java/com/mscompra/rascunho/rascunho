@@ -1,0 +1,26 @@
+MESSAGES.PROPERTIES
+
+NotBlank={0} é obrigatório
+
+
+NotNull={0} é obrigatório
+typeMismatch.java.time.OffsetDateTime={0} deve ser uma data/hora válida
+
+
+typeMismatch.java.lang.Long={0} deve ser um número válido
+
+# Pedido
+pedido.nome={0} é obrigatório
+
+
+pedido.cpfCliente={0} é obrigatório
+
+# suppress inspection "UnusedProperty"
+NotNull.pedido.cep={0} é obrigatório
+
+
+pedido.produto={0} é obrigatório
+NotNull.pedido.valor={0} é obrigatório
+
+# suppress inspection "UnusedProperty"
+NotNull.pedido.dataCompra={0} é obrigatório
